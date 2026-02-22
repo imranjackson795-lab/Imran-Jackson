@@ -1,0 +1,8 @@
+{
+  "name": "unameit",
+  "description": "A high-performance short-video social platform with soft transitions, live streaming, and creative filters.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
